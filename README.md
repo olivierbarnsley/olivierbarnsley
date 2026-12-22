@@ -1,17 +1,38 @@
-### Hi, I'm Olivier 👋
+# Olivier Barnsley
 
-🎓 **3rd-Year Computer Science (Honours)** student at the **University of Guelph** (Minor in Business | **84.7% GPA**)  
-📍 Toronto, ON / Guelph, ON | 🌐 Bilingual (English & French)  
-🔗 **[LinkedIn](https://www.linkedin.com/in/olivierbarnsley)** | 📧 **barnsley.olivier@gmail.com**
+**Computer Science (Honours), Minor in Business** — University of Guelph (`84.2%` GPA · Dean's Honours List)  
+Toronto / Guelph, ON · Bilingual (EN / FR)
 
-#### 🛠️ Technical Stack
-- **Languages:** C, Python, Java, SQL, HTML5/CSS3, Assembly, Bash, Skript, TypeScript, JavaScript, Swift
-- **Frameworks & Libraries:** React 19, Tailwind CSS v4, Vite, FastAPI, Streamlit, Pydantic, Playwright, ctypes (FFI), curses, Paper/Spigot API
-- **Tools & Systems:** Git, Docker, Linux/Unix, Wireshark, Figma, Xcode, SQLite, Typst, Valgrind, GDB
+I build systems tools, native macOS utilities, full-stack AI workflows, and game engines.
 
-#### 📂 Featured & Academic Projects
-- **[Controller4Mac](https://github.com/olivierbarnsley/Controller4Mac)** *(Public Flagship)* – Native Swift/Xcode macOS Menu Bar agent mapping wireless gamepad HID inputs to 60 FPS sub-pixel cursor movement, 2-axis scrolling, and context-aware system shortcuts.
-- **Hybrid C/Python Game Engine (`CIS2750`)** *(Private – Academic Policy)* – Custom C backend game engine featuring manual dynamic memory management (verified 100% leak-free via Valgrind) and comprehensive automated unit and integration test suites. Bridged to an interactive Python `curses` TUI via `ctypes` FFI and containerized in Docker.
-- **United Way Volunteer Portal (`CIS3750`)** *(Client Prototype)* – Responsive volunteer management and shift-scheduling web portal built with React 19, TypeScript 5.7, Vite, and Tailwind CSS v4 in collaboration with United Way stakeholders.
-- **InternMesh** *(Private)* – Async Python job market ingestion pipeline, Gemini LLM structured schema parser (`Pydantic`), deduplicated SQLite WAL database, and sub-30ms Typst document compilation engine.
-- **Custom Multiplayer Minecraft Server** *(Private – Production Server)* – Co-developed multiplayer server architecture using Java/Paper API and Skript, featuring modular skill trees, multi-tiered leveling state machines, and weighted probability loot engines.
+[Portfolio](https://olivierbarnsley.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/olivierbarnsley) · [Email](mailto:barnsley.olivier@gmail.com)
+
+---
+
+### Selected Work
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[Controller4Mac](https://github.com/olivierbarnsley/Controller4Mac)** | Native macOS menu bar app mapping wireless gamepads to a 60 Hz cursor, fractional scrolling, multi-display clamping, and context-aware shortcuts. | `Swift` `SwiftUI` `CoreGraphics` `GameController` |
+| **hawser** *(Contributor · Private)* | macOS & Apple Watch companion for steering coding agents over an E2E-encrypted Cloudflare Workers relay, plus a local Python sidecar. | `Swift` `CryptoKit` `Cloudflare Workers` `TypeScript` `Python` |
+| **InternMesh** *(Private)* | Full-stack job search pipeline with multi-provider LLM triage (`Pydantic`), Typst PDF resume compilation, SQLite WAL storage, and Playwright ATS autofill. | `Python` `FastAPI` `React` `TypeScript` `SQLite` `Playwright` `Typst` |
+| **LAST STOP: 13** *(In Progress)* | Server-authoritative Roblox turn-based RPG with ProfileStore persistence, headless Lune tests, and automated Blender/ffmpeg asset pipelines. | `Luau` `Rojo` `Lune` `Python` `Blender` |
+| **Treasure Runner** *(CIS\*2750 · Private)* | C11 multi-room puzzle engine bridged to a Python `curses` TUI via `ctypes` FFI, verified leak-free with Valgrind, Check, and GitLab CI. | `C` `Python` `ctypes` `curses` `Valgrind` |
+| **United Way Volunteer Portal** *(CIS\*3750)* | Mobile-first, AODA-accessible volunteer discovery and shift portal built in a 4-person Agile team for United Way stakeholders. | `React 19` `TypeScript` `Tailwind CSS v4` `Vite` |
+
+---
+
+### Stack
+
+- **Systems & Native:** `C` `Swift` `SwiftUI` `Assembly (68k)` `Bash` `Valgrind` `GDB` `Xcode`
+- **Backend & Automation:** `Python` `Java` `FastAPI` `Pydantic` `Playwright` `SQL` `PostgreSQL` `SQLite` `Typst`
+- **Web & Realtime:** `TypeScript` `JavaScript` `React 19` `Tailwind CSS v4` `Vite` `Cloudflare Workers` `Luau`
+- **Infrastructure & Tooling:** `Git` `Docker` `Linux/Unix` `GitHub Actions` `GitLab CI` `Wireshark` `Figma`
+
+---
+
+### Currently
+
+- **Teaching:** Incoming Undergraduate TA for Web Design & Development (`W27`, University of Guelph) · CS, Math & French Tutor at Megamind Learning Centre
+- **W27 Coursework:** Software Engineering (`CIS*3760`), Mobile Computing (`CIS*4030`), Software for Legacy Systems (`CIS*3190`)
+- **Building:** `LAST STOP: 13` and iterating on `InternMesh`
